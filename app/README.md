@@ -1,16 +1,40 @@
-# React + Vite
+# AI Exercise Assistant — Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+This folder contains the React frontend workspace for the [AI Exercise Assistant project](../README.md).
 
-Currently, two official plugins are available:
+## Current stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React 19
+- Vite 8
+- Oxlint
 
-## React Compiler
+## Setup
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+From this directory:
 
-## Expanding the Oxlint configuration
+```bash
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Create and preview a production build:
+
+```bash
+npm run build
+npm run preview
+```
+
+## Available scripts
+
+| Script | Purpose |
+|---|---|
+| `npm run dev` | Start the local Vite development server |
+| `npm run build` | Build the frontend for production |
+| `npm run lint` | Run Oxlint |
+| `npm run preview` | Preview the production build |
+
+## Development notes
+
+The root [project README](../README.md) documents the academic project goals, current implementation status, team, and planned milestones.
+
+Pose estimation, camera processing, exercise recognition, and feedback must be integrated and tested before they are described as completed product features.
