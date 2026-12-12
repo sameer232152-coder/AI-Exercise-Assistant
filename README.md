@@ -1,252 +1,107 @@
-# AI-Exercise-Assistant
+# AI Exercise Assistant
 
-An AI-powered exercise assistant that helps users perform exercises with proper posture and technique using Computer Vision and Pose Estimation.
+A student team project exploring an AI-assisted fitness experience. The goal is to help users understand exercise movement through camera-based posture analysis and clear feedback.
 
-## Project Overview
+> **Development status:** This repository currently contains a React 19 + Vite frontend workspace under `app/` and project documentation. The computer-vision pipeline, exercise counter, and real-time posture feedback are project goals; they should be marked as implemented only when the corresponding working modules are added and tested.
 
-AI Exercise Assistant is a computer-vision-based fitness application designed to analyze a user's exercise movements through a camera.
+## Project goals
 
-The system detects human body posture using pose estimation and provides feedback about exercise form. It can also count repetitions and help users perform exercises more accurately.
+- Explore camera-based exercise assistance.
+- Study human pose estimation and body-landmark tracking.
+- Design a workflow for analysing movement and exercise form.
+- Provide understandable feedback and repetition tracking when the analysis modules are implemented.
 
-The project is developed as a B.Tech Computer Science and Engineering Minor Project by a team of four students.
-
-## Objectives
-
-- Detect the user's body posture using a camera.
-- Identify and track body joints.
-- Count exercise repetitions automatically.
-- Analyze exercise posture and movement.
-- Provide real-time feedback to the user.
-- Create an easy-to-use AI-based fitness assistant.
-
-## Key Features
-
-- Real-time camera-based exercise detection
-- Human pose estimation
-- Automatic repetition counting
-- Exercise performance tracking
-- Incorrect posture detection
-- Real-time exercise feedback
-- Support for multiple exercises
-
-## Supported Exercises
-
-Initially, the project can support:
-
-- Squats
-- Push-ups
-- Bicep Curls
-- Jumping Jacks
-- Lunges
-
-More exercises can be added in future versions.
-
-## How It Works
+## Planned user journey
 
 ```text
-User
-  ↓
-Camera
-  ↓
-Video/Image Input
-  ↓
-Pose Detection
-  ↓
-Body Landmark Detection
-  ↓
-Angle & Movement Calculation
-  ↓
-Exercise Recognition
-  ↓
-Repetition Counting
-  ↓
-Posture Analysis
-  ↓
-Feedback to User
+User opens the application
+        |
+        v
+Camera / video input
+        |
+        v
+Pose and landmark detection
+        |
+        v
+Movement and joint-angle analysis
+        |
+        v
+Exercise-state evaluation
+        |
+        v
+Feedback and progress summary
 ```
 
-## Technologies Used
+## Current technology in the repository
 
-### Programming Language
+| Area | Technology | Status |
+|---|---|---|
+| Frontend workspace | React 19, React DOM | Present in `app/package.json` |
+| Frontend tooling | Vite 8, @vitejs/plugin-react | Present in `app/package.json` |
+| Linting | Oxlint | Present in `app/package.json` |
+| Pose estimation | To be selected / integrated | Planned |
+| Camera and CV processing | To be selected / integrated | Planned |
+| Backend and database | Not confirmed in current source tree | Not claimed |
 
-- Python
+## Run the current frontend workspace
 
-### Computer Vision
+Requirements: Node.js and npm.
 
-- OpenCV
-- MediaPipe
+```bash
+git clone https://github.com/sameer232152-coder/AI-Exercise-Assistant.git
+cd AI-Exercise-Assistant/app
+npm install
+npm run dev
+```
 
-### AI / Machine Learning
+Create a production build:
 
-- Pose Estimation
-- Machine Learning / Rule-Based Classification
+```bash
+npm run build
+npm run preview
+```
 
-### Frontend
-
-- HTML
-- CSS
-- JavaScript
-- React.js (if used)
-
-### Backend
-
-- Flask / FastAPI (if used)
-
-### Database
-
-- MySQL / MongoDB (if required)
-
-### Development Tools
-
-- VS Code
-- Git
-- GitHub
-
-## Project Structure
+## Repository structure
 
 ```text
 AI-Exercise-Assistant/
-│
-├── frontend/
-│
-├── backend/
-│
-├── models/
-│
-├── exercises/
-│   ├── squat.py
-│   ├── pushup.py
-│   ├── bicep_curl.py
-│   └── jumping_jack.py
-│
-├── utils/
-│
-├── dataset/
-│
-├── tests/
-│
-├── documentation/
-│
-├── requirements.txt
-├── .gitignore
-└── README.md
+├── AGENTS.md
+├── README.md
+└── app/
+    ├── package.json
+    ├── index.html
+    ├── src/
+    ├── public/
+    └── vite.config.js
 ```
 
-## Team Members
+## Planned development milestones
 
-| Name | Enrollment No. | Responsibility |
-| --- | --- | --- |
-| Sameer Pramanik | AJU/232152 | Project Lead / AI & Backend |
-| Abhishek Das | AJU/232242 | Frontend / UI |
-| Bhima Mukhi | AJU/232159 | Computer Vision / Database |
-| Rahul Kumar | AJU/232006 | Testing / Documentation |
+- [ ] Document the exercise-assistance use cases and safety boundaries.
+- [ ] Select and integrate a pose-estimation solution.
+- [ ] Add camera permission and video-input handling.
+- [ ] Implement and test movement metrics for one exercise.
+- [ ] Add feedback states and repetition logic.
+- [ ] Add automated tests and sample demonstrations.
+- [ ] Publish verified screenshots and a setup walkthrough.
 
-## Team Development Workflow
+## Team
 
-Since all four team members are working from different locations, the project will be developed collaboratively using Git and GitHub.
+| Name | Enrollment number |
+|---|---|
+| Sameer Pramanik | AJU/232152 |
+| Abhishek Das | AJU/232242 |
+| Bhima Mukhi | AJU/232159 |
+| Rahul Kumar | AJU/232006 |
 
-```text
-GitHub Repository
-       │
-       ├── main
-       │
-       ├── feature/frontend
-       │
-       ├── feature/pose-detection
-       │
-       ├── feature/exercise-module
-       │
-       └── feature/testing
-```
+**Institution:** Arka Jain University, Jamshedpur  
+**Programme:** B.Tech, Computer Science and Engineering  
+**Project guide:** Prof. Dr. Dilip Kumar
 
-Each member works on their assigned branch.
+## Safety note
 
-```bash
-git checkout -b feature/your-feature
-```
-
-After completing the work:
-
-```bash
-git add .
-git commit -m "Add exercise detection"
-git push origin feature/your-feature
-```
-
-Then create a Pull Request on GitHub and merge it into `main` after review.
-
-## Installation
-
-### 1. Clone the Repository
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd AI-Exercise-Assistant
-```
-
-### 2. Create Virtual Environment
-
-```bash
-python -m venv venv
-```
-
-### 3. Activate Environment
-
-Windows:
-
-```bash
-venv\Scripts\activate
-```
-
-Linux/macOS:
-
-```bash
-source venv/bin/activate
-```
-
-### 4. Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 5. Run the Application
-
-```bash
-python main.py
-```
-
-## Screenshots
-
-Screenshots of the application will be added here after development.
-
-## Future Scope
-
-- Add more exercises.
-- Improve posture detection accuracy.
-- Add personalized workout plans.
-- Add user profiles and progress tracking.
-- Add voice-based feedback.
-- Develop a mobile application.
-- Integrate advanced AI/ML models.
-- Add cloud-based user data storage.
-
-## Disclaimer
-
-This application is developed for educational and project purposes. It is not a substitute for professional medical or fitness advice.
-
-## Guided By
-
-Prof. Dr. Dilip Kumar
-
-## Institution
-
-Arka Jain University, Jamshedpur
-
-B.Tech – Computer Science and Engineering
-
-Academic Session: 2026–2027
+This is an educational software project, not a medical or professional fitness service. Any future exercise guidance should be validated carefully and should not replace advice from a qualified professional.
 
 ---
 
-⭐ If you find this project useful, consider giving the repository a star.
+Maintained as part of the team's academic project work.
